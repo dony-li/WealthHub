@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 215 25% 27%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    --primary: 215 85% 16%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 215 20% 93%;
+    --secondary-foreground: 215 25% 27%;
+
+    --muted: 215 20% 93%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 25% 88%;
+    --input: 215 25% 88%;
+    --ring: 215 85% 16%;
+
+    --chart-1: 215 85% 16%;
+    --chart-2: 142 76% 36%;
+    --chart-3: 198 88% 48%;
+    --chart-4: 39 100% 50%;
+    --chart-5: 0 84.2% 60.2%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(215 85% 16%), hsl(215 75% 28%));
+    --gradient-accent: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 66% 46%));
+    --gradient-hero: linear-gradient(180deg, hsl(215 40% 98%), hsl(215 40% 95%));
+    
+    --shadow-sm: 0 1px 2px 0 hsl(215 25% 27% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(215 25% 27% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(215 25% 27% / 0.1);
+    --shadow-glow: 0 0 20px hsl(215 85% 16% / 0.15);
+
+    --transition-base: all 0.2s ease;
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 215 28% 10%;
+    --foreground: 210 40% 98%;
+
+    --card: 215 25% 13%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 215 25% 13%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 215 85% 16%;
+
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 210 40% 98%;
+
+    --chart-1: 210 40% 98%;
+    --chart-2: 142 76% 36%;
+    --chart-3: 198 88% 48%;
+    --chart-4: 39 100% 50%;
+    --chart-5: 0 84.2% 60.2%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(210 40% 98%), hsl(210 30% 85%));
+    --gradient-accent: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 66% 46%));
+    --gradient-hero: linear-gradient(180deg, hsl(215 28% 10%), hsl(215 28% 13%));
+    
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.15);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.2);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.25);
+    --shadow-glow: 0 0 20px hsl(210 40% 98% / 0.15);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,4 @@
+project_id = "sankgjokzhencoeyymdg"
+
+[functions.check-trial-expiration]
+verify_jwt = false
